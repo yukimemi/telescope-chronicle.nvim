@@ -1,5 +1,5 @@
 preset = "github.com/yukimemi/pj-presets:nvim"
-applied_at = "2026-12-11T03:27:42.204668548Z"
+applied_at = "2026-12-12T03:25:52.243464402Z"
 
 [[templates]]
 source = "github.com/yukimemi/pj-base"
