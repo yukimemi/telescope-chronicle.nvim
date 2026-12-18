@@ -1,5 +1,5 @@
 preset = "github.com/yukimemi/pj-presets:nvim"
-applied_at = "2026-12-17T03:19:33.17701427Z"
+applied_at = "2026-12-18T03:20:57.892825478Z"
 
 [[templates]]
 source = "github.com/yukimemi/pj-base"
@@ -8,7 +8,7 @@ version = "0.18.0"
 
 [[templates]]
 source = "github.com/yukimemi/pj-nvim"
-rev = "493ced1fdab13069245cd4ec3c5d208e7241e27f"
+rev = "d64207fc08a35490f2a8a7f71ade6b3dcc84a460"
 version = "0.2.0"
 
 [files.".agents/skills/renri/SKILL.md"]
